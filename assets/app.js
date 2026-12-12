@@ -311,7 +311,8 @@
   const goMenu = () => { if (page !== 'menu') { try { history.pushState({}, '', new URL('menu/', ROOT)); route(); } catch (_) { location.href = new URL('menu/', ROOT); } } };
   document.querySelectorAll('a[href*="fmcshops"]').forEach(a => { a.setAttribute('href', 'menu/'); a.setAttribute('data-nav', ''); a.removeAttribute('target'); });
   /* the real "TRAY OF HAPPINESS!" scream, cut from the hero video */
-  const yell = () => {};
+  const scream = new Audio('assets/toh.m4a'); scream.preload = 'auto';
+  const yell = () => { try { scream.currentTime = 0; scream.volume = 1; const pr = scream.play(); if (pr) pr.catch(() => {}); } catch (e) {} };
   const pop = document.createElement('div'); pop.className = 'toh'; pop.setAttribute('aria-live', 'polite');
   pop.innerHTML = `<div class="toh-bub"><b>TRAY OF</b><b>HAPPINESS!!!</b></div><img class="toh-guy" src="assets/img/ibrahim.png" alt="Ibrahim Farchoukh">`;
   document.body.appendChild(pop);
