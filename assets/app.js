@@ -16,7 +16,7 @@
       showP:'Kel tray btenzal 3al counter ma3 jaras w sarkha, w kel el mat3am 3am yetfarraj. 3and Boo ma btekol w bas, bet3ish l lahza.',
       quote:'\u201CTRAY OF HAPPINESS!\u201D Bas tesma3a marra, btdall b rasak.',
       s1:'followers', s2:'fro3a', s3:'fet7in', live:'Jaw Boo', nStory:'Story', stE:'The Story', stH:'Mn Beirut la Saida.<br><em>3a ejro.</em>', stP:'Lamma fatah fere3 Saida, Ibrahim Farchoukh 2arar yemshe mn Beirut la Saida 3a ejro. W kel ma yemshe, el 3alam tzid. Wosel 3a Saida w le2a kel l balad natir.', stWho:'CEO w sa7eb el sarkha', stBtn:'▶ Shouf el 2esse kella', dine:'Dine in', deliv:'Delivery', offer:'Kel offer: burger + fries + Pepsi', bTag:'Mn el grill la idak',
-      pkE:'Ballesh men hon', pkH:'Pick your tray.<br><em>We ring the bell.</em>', pkP:'Real prices, no "DM for price". Add to your tray w order bi da2ee2a.', pkAll:'See the full menu →', how1H:'Pick', how1:'Add what you want to your tray.', how2H:'Delivery or pickup', how2:'From Monot, Batroun or Saida.', how3H:'Fet7in 24/24', how3:'Jou3an nos el leil? Ne7na fay2in.', hTray:'Tray', h3br:'Monot · Batroun · Saida', h3eye:'Burgers · Kilo wings · Shrimps', h3p:'Kel tray btenzal ma3 jaras w sarkha. Delivery, pickup aw dine-in, 24/24.', h3shout:'Hear the shout', menuE:'El Menu', menuH:'Na2e<br><em>sa3adtak.</em>', tAll:'Kelshi', chipLegend:'El ostoura',
+      pkE:'Ballesh men hon', pkH:'Pick your tray.<br><em>We ring the bell.</em>', pkP:'Real prices, no "DM for price". Add to your tray w order bi da2ee2a.', pkAll:'See the full menu →', how1H:'Pick', how1:'Add what you want to your tray.', how2H:'Delivery or pickup', how2:'From Monot, Batroun or Saida.', how3H:'Fet7in 24/24', how3:'Jou3an nos el leil? Ne7na fay2in.', h4live:'Fet7in hala2 · 24/24', h4t:'Big burgers.<br>Kilo wings.<br><span class="hl">Tray of Happiness.</span>', h4p:'Burgers, kilo wings w shrimp trays mn Monot, Batroun w Saida. Delivery, pickup aw dine-in.', h4f1:'Fet7in kel yom', h4f2:'Fro3: Monot, Batroun, Saida', h4f3:'Burgers start at', h4pick:'Today\'s pick', hTray:'Tray', h3br:'Monot · Batroun · Saida', h3eye:'Burgers · Kilo wings · Shrimps', h3p:'Kel tray btenzal ma3 jaras w sarkha. Delivery, pickup aw dine-in, 24/24.', h3shout:'Hear the shout', menuE:'El Menu', menuH:'Na2e<br><em>sa3adtak.</em>', tAll:'Kelshi', chipLegend:'El ostoura',
       m_tray:'Kilo wings w kilo shrimps, ma3 fries w soft drink. W btousal ma3 el sarkha.', cKg:'By Kg', cBurg:'Burgers', cApps:'Appetizers', cDrinks:'Drinks', cKgH:'By the Kilo', cBurgH:'Burgers', cAppsH:'Appetizers', cDrinksH:'Drinks & Shisha', lbp:'LBP',
       m_stray:'Kilo shrimps ma3 fries, cocktail sauce w Pepsi. Lal jamee3.',
       m_leb:'Coleslaw, batata w ketchup', m_cheese:'Jebneh. Classic.', m_bbq:'BBQ sauce', m_amer:'Banadoura w mayo',
@@ -40,7 +40,7 @@
       showP:'كل صينية بتنزل عالكونتوار مع جرس وصرخة، والمطعم كلّو عم يتفرّج. بـ Boo ما بتاكل وبس، بتعيش اللحظة.',
       quote:'«<span class="en">TRAY OF HAPPINESS!</span>» بس تسمعها مرّة، بتضلّ براسك.',
       s1:'متابع', s2:'فروع', s3:'فاتحين', live:'جوّ Boo', nStory:'القصة', stE:'القصة', stH:'من بيروت لصيدا.<br><em>عإجريه.</em>', stP:'لمّا فتح فرع صيدا، إبراهيم فرشوخ قرّر يمشي من بيروت لصيدا عإجريه. وكل ما يمشي، العالم تزيد. ووصل عصيدا ولاقى البلد كلها ناطرتو.', stWho:'<span class="en">CEO</span> وصاحب الصرخة', stBtn:'▶ شوف القصة كلها', dine:'بالمطعم', deliv:'ديليفري', offer:'كل <span class="en">offer</span>: برغر + بطاطا + بيبسي', bTag:'من الغريل لإيدك',
-      pkE:'بلّش من هون', pkH:'نقّي صينيّتك.<br><em>ونحنا مندقّ الجرس.</em>', pkP:'أسعار واضحة، بلا «إبعتلنا عالخاص». زيد عصينيّتك واطلب بدقيقة.', pkAll:'شوف المنيو كلّه ←', how1H:'نقّي', how1:'زيد يلّي بدّك ياه عصينيّتك.', how2H:'ديليفري أو بيك أب', how2:'من مونو، البترون أو صيدا.', how3H:'فاتحين 24/24', how3:'جوعان نص الليل؟ نحنا فايقين.', hTray:'الصينيّة', h3br:'مونو · البترون · صيدا', h3eye:'برغر · جوانح بالكيلو · قريدس', h3p:'كل صينيّة بتنزل مع جرس وصرخة. ديليفري، بيك أب أو بالمطعم، 24/24.', h3shout:'اسمع الصرخة', menuE:'المنيو', menuH:'نقّي<br><em>سعادتك.</em>', tAll:'الكل', chipLegend:'الأسطورة',
+      pkE:'بلّش من هون', pkH:'نقّي صينيّتك.<br><em>ونحنا مندقّ الجرس.</em>', pkP:'أسعار واضحة، بلا «إبعتلنا عالخاص». زيد عصينيّتك واطلب بدقيقة.', pkAll:'شوف المنيو كلّه ←', how1H:'نقّي', how1:'زيد يلّي بدّك ياه عصينيّتك.', how2H:'ديليفري أو بيك أب', how2:'من مونو، البترون أو صيدا.', how3H:'فاتحين 24/24', how3:'جوعان نص الليل؟ نحنا فايقين.', h4live:'فاتحين هلّق · 24/24', h4t:'برغر كبير. جوانح بالكيلو.<br><span class="hl">Tray of Happiness.</span>', h4p:'برغر، جوانح بالكيلو وصواني قريدس من مونو، البترون وصيدا. ديليفري، بيك أب أو بالمطعم.', h4f1:'فاتحين كل يوم', h4f2:'فروع: مونو، البترون، صيدا', h4f3:'البرغر بيبلّش من', h4pick:'اختيار اليوم', hTray:'الصينيّة', h3br:'مونو · البترون · صيدا', h3eye:'برغر · جوانح بالكيلو · قريدس', h3p:'كل صينيّة بتنزل مع جرس وصرخة. ديليفري، بيك أب أو بالمطعم، 24/24.', h3shout:'اسمع الصرخة', menuE:'المنيو', menuH:'نقّي<br><em>سعادتك.</em>', tAll:'الكل', chipLegend:'الأسطورة',
       m_tray:'كيلو جوانح وكيلو قريدس، مع بطاطا ومشروب. وبتوصل مع الصرخة.', cKg:'بالكيلو', cBurg:'برغر', cApps:'مقبّلات', cDrinks:'مشروبات', cKgH:'بالكيلو', cBurgH:'برغر', cAppsH:'مقبّلات', cDrinksH:'مشروبات وأراكيل', lbp:'ل.ل',
       m_stray:'كيلو قريدس مع بطاطا، كوكتيل صوص وبيبسي. للجمعة.',
       m_leb:'كول سلو، بطاطا وكاتشب', m_cheese:'جبنة. كلاسيك.', m_bbq:'صوص BBQ', m_amer:'بندورة ومايونيز',
@@ -125,20 +125,43 @@
     document.querySelectorAll('[data-lbp]').forEach(e => e.textContent = lbpFmt(+e.dataset.lbp, sfx));
   }
 
-  /* ---------- HERO (restaurant video bg + food) ---------- */
-  const hero = document.getElementById('top'), v = document.getElementById('hv');
+  /* ---------- HERO: editorial split, real food slideshow you can add from ---------- */
+  const hero = document.getElementById('top');
+  const v = { paused: true, play() { return Promise.resolve(); }, pause() {} };
   let ended = false;
-  const start = () => { const pr = v.play(); if (pr) pr.catch(() => {}); };
+  const start = () => {};
   function setChip() {}
   function fit() {}
-  requestAnimationFrame(() => hero.classList.add('in'));
-  if (matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
-    const food = hero.querySelector('.h3food');
-    hero.addEventListener('pointermove', e => { const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-      food.style.setProperty('--mx', (x * 18).toFixed(1) + 'px'); food.style.setProperty('--my', (y * 14).toFixed(1) + 'px'); });
+  const SLIDES = [
+    ['assets/img/sc/b3.jpg', 'burgers', 'Juice'],
+    ['assets/img/sc/wings.jpg', 'kg', 'Wings 1kg'],
+    ['assets/img/sc/b1.jpg', 'burgers', 'Lebanese'],
+    ['assets/img/sc/shrimp.jpg', 'kg', 'Shrimp 1kg'],
+    ['assets/img/sc/b2.jpg', 'burgers', 'Grilled Chicken']
+  ].map(([img, k, n]) => { const r = (MENU[k] || []).find(x => x[0] === n) || [n, '', 0]; return { img, id: oid(k, n), n, d: r[1], p: r[2] }; });
+  const sw = document.getElementById('h4slides'), bars = document.getElementById('h4bars');
+  sw.innerHTML = SLIDES.map((s, i) => `<img src="${s.img}" alt="${s.n}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>`).join('');
+  bars.innerHTML = SLIDES.map(() => '<i><b></b></i>').join('');
+  const imgs = [...sw.children], bs = [...bars.children];
+  let cur = -1, tmr = 0; const DUR = 5000;
+  function show(i) {
+    cur = (i + SLIDES.length) % SLIDES.length; const s = SLIDES[cur];
+    imgs.forEach((im, k) => im.classList.toggle('on', k === cur));
+    bs.forEach((b, k) => { b.className = k < cur ? 'done' : ''; });
+    void bars.offsetWidth; bs[cur].className = 'run';
+    const card = document.getElementById('h4card'); card.classList.remove('sw'); void card.offsetWidth; card.classList.add('sw');
+    document.getElementById('h4n').textContent = s.n; document.getElementById('h4d').textContent = s.d || '';
+    document.getElementById('h4pr').textContent = usd(s.p);
+    const st = document.getElementById('h4step'); st.dataset.oid = s.id; st.dataset.st = ''; st.innerHTML = '';
+    if (window.Order && Order.refresh) Order.refresh();
+    clearTimeout(tmr); tmr = setTimeout(() => show(cur + 1), DUR);
   }
-  { const set = (id, k, n) => { const el = document.getElementById(id), r = (MENU[k] || []).find(x => x[0] === n); if (el && r) el.textContent = usd(r[2]); };
-    set('hpSwiss', 'burgers', 'Swiss Mushroom'); set('hpWings', 'kg', 'Wings 1kg'); }
+  bars.addEventListener('click', e => { const i = bs.indexOf(e.target.closest('i')); if (i > -1) show(i); });
+  { let x0 = null; sw.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
+    sw.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1) * (document.documentElement.dir === 'rtl' ? -1 : 1)); x0 = null; }); }
+  { const mins = (MENU.burgers || []).map(r => r[2]); const f = document.getElementById('h4from'); if (f && mins.length) f.textContent = usd(Math.min(...mins)); }
+  { const nav = document.getElementById('nav'), inn = hero.querySelector('.h4in'); const pad = () => { inn.style.paddingTop = (nav.offsetHeight + (innerWidth > 900 ? 40 : 14)) + 'px'; }; pad(); addEventListener('resize', pad); }
+  requestAnimationFrame(() => { hero.classList.add('in'); show(0); });
 
   /* ---------- Language ---------- */
   let openState = true;
@@ -220,7 +243,6 @@
     if (heroWasPlaying && !ended) v.play().catch(() => {});
   }
   document.getElementById('playStory').addEventListener('click', () => openStory());
-  document.getElementById('replay').addEventListener('click', () => openStory('assets/video/hero.mp4', 'assets/img/hero-poster.jpg'));
   document.getElementById('mclose').addEventListener('click', closeStory);
   modal.addEventListener('click', e => { if (e.target === modal) closeStory(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('on')) closeStory(); });
@@ -289,8 +311,7 @@
   const goMenu = () => { if (page !== 'menu') { try { history.pushState({}, '', new URL('menu/', ROOT)); route(); } catch (_) { location.href = new URL('menu/', ROOT); } } };
   document.querySelectorAll('a[href*="fmcshops"]').forEach(a => { a.setAttribute('href', 'menu/'); a.setAttribute('data-nav', ''); a.removeAttribute('target'); });
   /* the real "TRAY OF HAPPINESS!" scream, cut from the hero video */
-  const scream = new Audio('assets/toh.m4a'); scream.preload = 'auto';
-  const yell = () => { try { scream.currentTime = 0; scream.volume = 1; const pr = scream.play(); if (pr) pr.catch(() => {}); } catch (e) {} };
+  const yell = () => {};
   const pop = document.createElement('div'); pop.className = 'toh'; pop.setAttribute('aria-live', 'polite');
   pop.innerHTML = `<div class="toh-bub"><b>TRAY OF</b><b>HAPPINESS!!!</b></div><img class="toh-guy" src="assets/img/ibrahim.png" alt="Ibrahim Farchoukh">`;
   document.body.appendChild(pop);

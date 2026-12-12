@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<base href="/booburgerdemo/">
+<script>document.write('<base href="' + (location.hostname.endsWith('github.io') ? '/booburgerdemo/' : '/') + '">')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Boo Burger — Tray of Happiness | Monot · Batroun · Saida</title>
 <meta name="description" content="Boo Burger, Lebanon. A2wa tray of happiness bi kel Lebnen: kilo wings, fries, toum w Pepsi. Monot, Batroun w Saida. Fet7in 24/24.">
@@ -31,30 +31,31 @@
 </nav>
 
 <main class="page" data-page="home">
-<header class="hero3" id="top">
-  <div class="h3bg" aria-hidden="true">
-    <video id="hv" muted autoplay loop playsinline preload="metadata" poster="assets/img/vibe-poster.jpg" src="assets/video/vibe.mp4"></video>
-  </div>
-  <div class="h3shade" aria-hidden="true"></div>
-  <div class="h3in">
-    <div class="h3copy">
-      <div class="h3chips"><span class="live"><i></i><b data-k="h24">Fet7in 24/24</b></span><span data-k="h3br">Monot · Batroun · Saida</span></div>
-      <p class="h3eye" data-k="h3eye">Burgers · Kilo wings · Shrimps</p>
-      <h1 class="h3t" aria-label="Tray of Happiness"><span class="a">Tray of</span><span class="b">Happiness</span></h1>
-      <p class="h3p" data-k="h3p">Every tray lands with a bell and a shout. Delivery, pickup or dine-in, 24/24.</p>
-      <div class="h3cta">
+<header class="hero4" id="top">
+  <div class="h4in">
+    <div class="h4copy">
+      <span class="h4live"><i></i><b data-k="h4live">Open now · 24/24</b></span>
+      <h1 class="h4t" data-k="h4t">Big burgers.<br>Kilo wings.<br><span class="hl">Tray of Happiness.</span></h1>
+      <p class="h4p" data-k="h4p">Fresh burgers, kilo wings and shrimp trays from Monot, Batroun and Saida. Delivery, pickup or dine-in.</p>
+      <div class="h4cta">
         <a class="pill fire" href="https://fmcshops.com/booburger" target="_blank" rel="noopener" data-k="orderArrow">Order now →</a>
         <a class="pill ghost" href="menu/" data-nav data-k="seeMenu">See the menu</a>
       </div>
-      <p class="h3hp"><span class="hp" id="hPrice"></span></p>
+      <ul class="h4facts">
+        <li><b>24/24</b><span data-k="h4f1">Open every day</span></li>
+        <li><b>3</b><span data-k="h4f2">Branches: Monot, Batroun, Saida</span></li>
+        <li><b id="h4from">$6.5</b><span data-k="h4f3">Burgers start at</span></li>
+      </ul>
     </div>
-    <div class="h3food" aria-hidden="true">
-      <figure class="fd1"><img src="assets/img/menu/swiss.jpg" alt=""><figcaption><b>Swiss Mushroom</b><span id="hpSwiss">$9</span></figcaption></figure>
-      <figure class="fd2"><img src="assets/img/sc/wings.jpg" alt=""><figcaption><b>Wings 1KG</b><span id="hpWings">$14</span></figcaption></figure>
-      <button class="shout" id="replay" type="button" aria-label="Hear the Tray of Happiness shout"><span class="ring"><img src="assets/img/scream.jpg" alt=""><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i></span><small data-k="h3shout">Hear the shout</small></button>
+    <div class="h4media">
+      <div class="h4slides" id="h4slides" aria-roledescription="carousel"></div>
+      <div class="h4bars" id="h4bars" aria-hidden="true"></div>
+      <div class="h4card" id="h4card" data-oimg>
+        <div class="h4ct"><small data-k="h4pick">Today's pick</small><b id="h4n"></b><span id="h4d"></span></div>
+        <div class="h4cr"><b class="h4p2" id="h4pr"></b><div class="o-step" id="h4step" data-oid=""></div></div>
+      </div>
     </div>
   </div>
-  <a class="h3down" href="#picks" aria-label="Scroll"><span></span></a>
 </header>
 
 <div class="ticker" aria-hidden="true"><div class="t" data-k="ticker"></div></div>
