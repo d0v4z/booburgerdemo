@@ -16,7 +16,7 @@
       showP:'Kel tray btenzal 3al counter ma3 jaras w sarkha, w kel el mat3am 3am yetfarraj. 3and Boo ma btekol w bas, bet3ish l lahza.',
       quote:'\u201CTRAY OF HAPPINESS!\u201D Bas tesma3a marra, btdall b rasak.',
       s1:'followers', s2:'fro3a', s3:'fet7in', live:'Jaw Boo', nStory:'Story', stE:'The Story', stH:'Mn Beirut la Saida.<br><em>3a ejro.</em>', stP:'Lamma fatah fere3 Saida, Ibrahim Farchoukh 2arar yemshe mn Beirut la Saida 3a ejro. W kel ma yemshe, el 3alam tzid. Wosel 3a Saida w le2a kel l balad natir.', stWho:'CEO w sa7eb el sarkha', stBtn:'▶ Shouf el 2esse kella', dine:'Dine in', deliv:'Delivery', offer:'Kel offer: burger + fries + Pepsi', bTag:'Mn el grill la idak',
-      menuE:'El Menu', menuH:'Na2e<br><em>sa3adtak.</em>', tAll:'Kelshi', chipLegend:'El ostoura',
+      pkE:'Ballesh men hon', pkH:'Pick your tray.<br><em>We ring the bell.</em>', pkP:'Real prices, no "DM for price". Add to your tray w order bi da2ee2a.', pkAll:'See the full menu →', how1H:'Pick', how1:'Add what you want to your tray.', how2H:'Delivery or pickup', how2:'From Monot, Batroun or Saida.', how3H:'Fet7in 24/24', how3:'Jou3an nos el leil? Ne7na fay2in.', hTray:'Tray', menuE:'El Menu', menuH:'Na2e<br><em>sa3adtak.</em>', tAll:'Kelshi', chipLegend:'El ostoura',
       m_tray:'Kilo wings w kilo shrimps, ma3 fries w soft drink. W btousal ma3 el sarkha.', cKg:'By Kg', cBurg:'Burgers', cApps:'Appetizers', cDrinks:'Drinks', cKgH:'By the Kilo', cBurgH:'Burgers', cAppsH:'Appetizers', cDrinksH:'Drinks & Shisha', lbp:'LBP',
       m_stray:'Kilo shrimps ma3 fries, cocktail sauce w Pepsi. Lal jamee3.',
       m_leb:'Coleslaw, batata w ketchup', m_cheese:'Jebneh. Classic.', m_bbq:'BBQ sauce', m_amer:'Banadoura w mayo',
@@ -40,7 +40,7 @@
       showP:'كل صينية بتنزل عالكونتوار مع جرس وصرخة، والمطعم كلّو عم يتفرّج. بـ Boo ما بتاكل وبس، بتعيش اللحظة.',
       quote:'«<span class="en">TRAY OF HAPPINESS!</span>» بس تسمعها مرّة، بتضلّ براسك.',
       s1:'متابع', s2:'فروع', s3:'فاتحين', live:'جوّ Boo', nStory:'القصة', stE:'القصة', stH:'من بيروت لصيدا.<br><em>عإجريه.</em>', stP:'لمّا فتح فرع صيدا، إبراهيم فرشوخ قرّر يمشي من بيروت لصيدا عإجريه. وكل ما يمشي، العالم تزيد. ووصل عصيدا ولاقى البلد كلها ناطرتو.', stWho:'<span class="en">CEO</span> وصاحب الصرخة', stBtn:'▶ شوف القصة كلها', dine:'بالمطعم', deliv:'ديليفري', offer:'كل <span class="en">offer</span>: برغر + بطاطا + بيبسي', bTag:'من الغريل لإيدك',
-      menuE:'المنيو', menuH:'نقّي<br><em>سعادتك.</em>', tAll:'الكل', chipLegend:'الأسطورة',
+      pkE:'بلّش من هون', pkH:'نقّي صينيّتك.<br><em>ونحنا مندقّ الجرس.</em>', pkP:'أسعار واضحة، بلا «إبعتلنا عالخاص». زيد عصينيّتك واطلب بدقيقة.', pkAll:'شوف المنيو كلّه ←', how1H:'نقّي', how1:'زيد يلّي بدّك ياه عصينيّتك.', how2H:'ديليفري أو بيك أب', how2:'من مونو، البترون أو صيدا.', how3H:'فاتحين 24/24', how3:'جوعان نص الليل؟ نحنا فايقين.', hTray:'الصينيّة', menuE:'المنيو', menuH:'نقّي<br><em>سعادتك.</em>', tAll:'الكل', chipLegend:'الأسطورة',
       m_tray:'كيلو جوانح وكيلو قريدس، مع بطاطا ومشروب. وبتوصل مع الصرخة.', cKg:'بالكيلو', cBurg:'برغر', cApps:'مقبّلات', cDrinks:'مشروبات', cKgH:'بالكيلو', cBurgH:'برغر', cAppsH:'مقبّلات', cDrinksH:'مشروبات وأراكيل', lbp:'ل.ل',
       m_stray:'كيلو قريدس مع بطاطا، كوكتيل صوص وبيبسي. للجمعة.',
       m_leb:'كول سلو، بطاطا وكاتشب', m_cheese:'جبنة. كلاسيك.', m_bbq:'صوص BBQ', m_amer:'بندورة ومايونيز',
@@ -107,6 +107,13 @@
   const TRAY = Object.assign({ p: 2970000, img: 'assets/img/tray.jpg' }, OVR.tray || {});
   const ORDER_ITEMS = [{ id: 'tray', n: 'Tray of Happiness', p: TRAY.p, img: TRAY.img, kg: true, off: !!TRAY.off }];
   for (const k in MENU) MENU[k].forEach(([n, d, l, p]) => ORDER_ITEMS.push({ id: oid(k, n), n, p: l, img: PH[p] || null, kg: k === 'kg', off: !!(OVR[oid(k, n)] || {}).off }));
+  /* home: priced picks you can add straight to the tray */
+  const PICKS = [['kg', 'Wings 1kg'], ['kg', 'Shrimp 1kg'], ['burgers', 'Swiss Mushroom'], ['burgers', 'Juice'], ['burgers', 'Messy'], ['burgers', 'Nashville Hot Chicken'], ['apps', 'Mix Appetizers'], ['burgers', 'Lebanese']];
+  const pg = document.getElementById('picksGrid');
+  if (pg) pg.innerHTML = PICKS.map(([k, name], i) => { const r = (MENU[k] || []).find(x => x[0] === name); if (!r) return '';
+    const [n, d, l, ph] = r; return `<article class="pk rv" style="--i:${i % 4}" data-oimg><div class="ph"><img src="${PH[ph] || 'assets/img/logo.png'}" alt="${n}" loading="lazy"></div>
+      <div class="bd"><h4>${n}</h4>${d ? `<p>${d}</p>` : ''}<div class="pr"><b>${usd(l)}</b><small class="lbp" data-lbp="${l}"></small></div><div class="o-step" data-oid="${oid(k, n)}"></div></div></article>`; }).join('');
+  { const tu = document.getElementById('trayUsd'), tl = document.getElementById('trayLbp'); if (tu) tu.textContent = usd(TRAY.p); if (tl) tl.dataset.lbp = TRAY.p; }
   if (OVR.tray) document.querySelectorAll('.tbig').forEach(t => { const b = t.querySelector('.bigprice b'), sm = t.querySelector('.bigprice [data-lbp]'), im = t.querySelector('.ph img');
     if (b) b.textContent = usd(TRAY.p); if (sm) sm.dataset.lbp = TRAY.p; if (im && OVR.tray.img) im.src = TRAY.img; });
   function renderMenu(sfx) {
@@ -213,6 +220,7 @@
     renderMenu(d.lbp); if (window.Order && Order.relabel) Order.relabel();
     document.querySelectorAll('[data-wa]').forEach(a => a.href = 'https://wa.me/' + a.dataset.wa + '?text=' + encodeURIComponent(d.waMsg));
     document.querySelector('#open > span:last-child').textContent = openState ? d.openNow : d.closedNow;
+    { const hp = document.getElementById('hPrice'); if (hp) hp.textContent = d.hTray + ' · ' + usd(TRAY.p); }
     setChip(); fit();
     try { localStorage.setItem('boo-lang', l); } catch (e) {}
   }
@@ -312,12 +320,12 @@
 
   /* ---------- Scroll showcase (FriesLab-style) ---------- */
   const sc = document.getElementById('showcase');
-  const chs = [...sc.querySelectorAll('.ch')], dots = [...sc.querySelectorAll('.sc-dots i')];
+  const chs = sc ? [...sc.querySelectorAll('.ch')] : [], dots = sc ? [...sc.querySelectorAll('.sc-dots i')] : [];
   const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   let scTick = false;
   function showcase() {
     scTick = false;
-    if (page !== 'home') return;
+    if (!sc || page !== 'home') return;
     const r = sc.getBoundingClientRect(), span = sc.offsetHeight - innerHeight;
     if (r.bottom < 0 || r.top > innerHeight) return;
     const P = Math.min(1, Math.max(0, -r.top / span)) * chs.length;

@@ -9,14 +9,14 @@
 <meta name="theme-color" content="#0d0b0a">
 <meta property="og:title" content="Boo Burger | Tray of Happiness">
 <meta property="og:description" content="A2wa tray of happiness bi kel Lebnen. Monot · Batroun · Saida, fet7in 24/24.">
-<meta property="og:image" content="assets/img/tray.jpg">
+<meta property="og:image" content="https://d0v4z.github.io/booburgerdemo/assets/img/tray.jpg">
 <link rel="icon" href="assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=1794525151">
-<link rel="stylesheet" href="assets/order.css?v=1794525151">
-<link rel="stylesheet" href="assets/boo-order.css?v=1794525151">
+<link rel="stylesheet" href="assets/site.css?v=1795100000">
+<link rel="stylesheet" href="assets/order.css?v=1795100000">
+<link rel="stylesheet" href="assets/boo-order.css?v=1795100000">
 </head>
 <body>
 
@@ -47,7 +47,7 @@
     </h1>
     <div class="after">
       <p data-k="heroP">A2wa tray of happiness bi kel Lebnen.</p>
-      <div class="hchips"><span class="live"><i></i><b data-k="h24">Fet7in 24/24</b></span><span data-k="hb1">Monot</span><span data-k="hb2">Batroun</span><span data-k="hb3">Saida</span></div>
+      <div class="hchips"><span class="live"><i></i><b data-k="h24">Fet7in 24/24</b></span><span data-k="hb1">Monot</span><span data-k="hb2">Batroun</span><span data-k="hb3">Saida</span><span class="hp" id="hPrice"></span></div>
       <div class="row">
         <a class="pill fire" href="https://fmcshops.com/booburger" target="_blank" rel="noopener" data-k="orderArrow">Order now →</a>
         <a class="pill ghost" href="menu/" data-nav data-k="seeMenu">See the menu</a>
@@ -83,34 +83,32 @@
   </div>
 </section>
 
-<section class="sec sc-head" id="na2e">
+<section class="sec picks" id="picks">
   <div class="wrap">
-    <div class="eyebrow rv" data-k="menuE"></div>
-    <h2 class="h2 rv" data-k="menuH"></h2>
-  </div>
-</section>
-<section class="showcase" id="showcase">
-  <div class="sc-pin">
-    <div class="ch" data-ch="0">
-      <h3 class="ttl en">Our signature <span class="tagr">Burgers</span></h3>
-      <div class="f" style="--x:16%;--y:60%;--w:min(46vw,360px)" data-fx="-70" data-fy="20" data-fr="-25"><img src="assets/img/sc/b1.jpg" alt="Lebanese burger"></div>
-      <div class="f" style="--x:84%;--y:60%;--w:min(46vw,360px)" data-fx="70" data-fy="20" data-fr="25"><img src="assets/img/sc/b3.jpg" alt="Juice burger"></div>
-      <div class="f" style="--x:50%;--y:58%;--w:min(74vw,540px)" data-fx="0" data-fy="60" data-fr="0"><img src="assets/img/sc/b2.jpg" alt="Grilled chicken burger"></div>
-      <p class="scsub" data-k="sc1"></p>
+    <div class="pk-head">
+      <div>
+        <div class="eyebrow rv" data-k="pkE">Ballesh men hon</div>
+        <h2 class="h2 rv" data-k="pkH">Pick your tray.<br><em>We ring the bell.</em></h2>
+      </div>
+      <p class="lede rv" data-k="pkP">Real prices, no "DM for price". Add to your tray and order in a minute.</p>
     </div>
-    <div class="ch" data-ch="1">
-      <h3 class="ttl en">Tray of <span class="tagr">Happiness</span></h3>
-      <div class="f" style="--x:30%;--y:60%;--w:min(64vw,500px)" data-fx="-80" data-fy="10" data-fr="-30"><img src="assets/img/sc/wings.jpg" alt="Wings tray"></div>
-      <div class="f" style="--x:70%;--y:63%;--w:min(64vw,500px)" data-fx="80" data-fy="15" data-fr="30"><img src="assets/img/sc/shrimp.jpg" alt="Shrimp tray"></div>
-      <p class="scsub" data-k="sc2"></p>
+    <article class="pk-tray rv" data-oimg>
+      <div class="ph"><img src="assets/img/tray.jpg" alt="Tray of Happiness" loading="lazy"><span class="kg">1KG + 1KG</span></div>
+      <div class="bd">
+        <span class="chip" data-k="chipLegend">El ostoura</span>
+        <h3>Tray of Happiness</h3>
+        <p data-k="m_tray"></p>
+        <div class="bigprice"><b id="trayUsd">$33</b><small class="lbp" id="trayLbp" data-lbp="2970000"></small></div>
+        <div class="o-step o-big" data-oid="tray"></div>
+      </div>
+    </article>
+    <div class="pk-grid" id="picksGrid"></div>
+    <div class="pk-more rv"><a class="pill fire" href="menu/" data-nav data-k="pkAll">See the full menu →</a></div>
+    <div class="how rv">
+      <div><b>01</b><h4 data-k="how1H">Pick</h4><p data-k="how1">Add what you want to your tray.</p></div>
+      <div><b>02</b><h4 data-k="how2H">Delivery or pickup</h4><p data-k="how2">From Monot, Batroun or Saida.</p></div>
+      <div><b>03</b><h4 data-k="how3H">Fet7in 24/24</h4><p data-k="how3">Midnight craving? We're up.</p></div>
     </div>
-    <div class="ch" data-ch="2">
-      <h3 class="ttl en">The <span class="tagr">Starters</span></h3>
-      <div class="f" style="--x:54%;--y:60%;--w:min(92vw,620px)" data-fx="70" data-fy="30" data-fr="18"><img src="assets/img/sc/platter.jpg" alt="Starters platter"></div>
-      <p class="scsub" data-k="sc3"></p>
-    </div>
-    <div class="sc-dots" aria-hidden="true"><i></i><i></i><i></i></div>
-    <a class="pill fire sc-cta" href="menu/" data-nav data-k="scCta"></a>
   </div>
 </section>
 
@@ -240,7 +238,7 @@
   <a class="pill ghost" href="./#branches" data-nav data-k="callBr">Call a branch</a>
 </div>
 
-<script src="assets/order.js?v=1794525151"></script>
-<script src="assets/app.js?v=1794525151"></script>
+<script src="assets/order.js?v=1795100000"></script>
+<script src="assets/app.js?v=1795100000"></script>
 </body>
 </html>

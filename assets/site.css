@@ -446,3 +446,54 @@ html[dir=ltr] .bubble{left:auto;right:16px}
   .bubble small{font-size:12px}
   .hchips{margin:16px 0 20px}
 }
+
+/* ===== home picks (priced, add to tray) ===== */
+.hchips .hp{background:var(--flame);border-color:var(--flame);color:#140a05}
+.hchips .hp:empty{display:none}
+.picks{padding-top:clamp(70px,9vw,120px)}
+.pk-head{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:end}
+.pk-head .lede{margin:0 0 6px auto}
+html[dir=rtl] .pk-head .lede{margin:0 auto 6px 0}
+.pk-tray{margin-top:clamp(28px,4vw,46px);display:grid;grid-template-columns:1.25fr 1fr;border-radius:28px;overflow:hidden;background:var(--char);border:1px solid var(--line);transition:box-shadow .3s}
+.pk-tray .ph{position:relative;min-height:320px;overflow:hidden}
+.pk-tray .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pk-tray:hover .ph img{transform:scale(1.05)}
+.pk-tray .kg{position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:var(--amber);color:#140a05;font:900 14px/1 var(--display)}
+html[dir=rtl] .pk-tray .kg{left:auto;right:16px}
+.pk-tray .bd{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.pk-tray .chip{align-self:flex-start;padding:6px 12px;border-radius:999px;background:rgba(255,90,31,.16);color:var(--flame);font-weight:800;font-size:13px}
+.pk-tray h3{font:900 clamp(34px,4.4vw,58px)/.95 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin-top:14px}
+.pk-tray p{color:var(--mute);margin-top:12px;max-width:40ch}
+.pk-tray .bigprice{margin-top:18px;display:flex;align-items:baseline;gap:12px}
+.pk-tray .bigprice b{font:900 clamp(40px,5vw,60px)/1 var(--display);color:var(--flame)}
+.pk-tray .bigprice small{color:var(--mute);font-size:14px}
+.pk-tray .o-big{margin-top:18px;align-self:flex-start;height:54px}
+.pk-tray:has(.o-step.on){box-shadow:0 0 0 2px var(--flame),0 30px 80px -20px rgba(255,90,31,.5)}
+.pk-grid{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pk{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--char);border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,1.4,.4,1),border-color .3s,box-shadow .3s;transition-delay:calc(var(--i,0)*60ms)}
+.pk:hover{transform:translateY(-6px);border-color:rgba(255,90,31,.45);transition-delay:0s}
+.pk:has(.o-step.on){border-color:var(--flame);box-shadow:0 20px 50px -20px rgba(255,90,31,.5)}
+.pk .ph{aspect-ratio:4/3;overflow:hidden;background:var(--smoke)}
+.pk .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.pk:hover .ph img{transform:scale(1.08) rotate(-1deg)}
+.pk .bd{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.pk h4{font:900 19px/1.1 var(--display);text-transform:uppercase;letter-spacing:-.01em}
+.pk p{color:var(--mute);font-size:13px;line-height:1.45;margin-top:6px}
+.pk .pr{margin-top:auto;padding-top:12px;display:flex;align-items:baseline;gap:8px}
+.pk .pr b{font:900 24px/1 var(--display);color:var(--flame)}
+.pk .pr small{color:var(--mute);font-size:12px}
+.pk .o-step{margin-top:12px}
+.pk-more{margin-top:26px;display:flex;justify-content:center}
+.how{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.how>div{padding:22px 18px 0 0}
+.how>div+div{padding-inline-start:22px;border-inline-start:1px solid var(--line)}
+.how b{font:900 14px/1 var(--display);color:var(--flame)}
+.how h4{font:900 22px/1.1 var(--display);text-transform:uppercase;margin-top:10px}
+.how p{color:var(--mute);font-size:14px;margin-top:6px}
+@media (max-width:980px){.pk-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.pk-head{grid-template-columns:1fr}.pk-head .lede{margin:0}
+  .pk-tray{grid-template-columns:1fr}.pk-tray .ph{min-height:0;aspect-ratio:4/3}
+  .pk-grid{gap:10px}.pk .bd{padding:12px}.pk h4{font-size:16px}.pk p{display:none}.pk .pr b{font-size:21px}
+  .how{grid-template-columns:1fr}.how>div{padding:18px 0}.how>div+div{padding-inline-start:0;border-inline-start:0;border-top:1px solid var(--line)}}
+/* footer word always fits */
+.mark{font-size:clamp(52px,12.4vw,190px)!important;overflow:hidden}
