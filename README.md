@@ -3,6 +3,7 @@
 Website for Boo Burger (Monot, Batroun, Saida), built by Yalla Website. English and Arabic.
 
 - `/` home, `/menu/` full menu, `/order/` sends the order to the branch on WhatsApp, `/thestory/` Ibrahim's walk
+- `/reserve/` table reservations, sent to the branch on WhatsApp
 - `/inhousemenu/` table menu for the QR code (view only, both languages)
 - `/admin/` prices, photos, sold out, offers, closed days and branch numbers
 

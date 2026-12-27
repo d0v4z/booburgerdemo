@@ -13,8 +13,8 @@ window.BOO={
 },
 {
 "id": "sides",
-"en": "Fried things",
-"ar": "مقالي"
+"en": "Sides",
+"ar": "مقبّلات"
 },
 {
 "id": "salads",
@@ -48,56 +48,55 @@ window.BOO={
 "soldout": false
 },
 {
-"id": "wings1",
+"id": "wings",
 "cat": "kilo",
 "name": {
-"en": "Wings, 1 kg",
-"ar": "جوانح، كيلو"
-},
-"desc": {
-"en": "Secret sauce, garlic, BBQ, fries and a soft drink",
-"ar": "صوص سرّي، توم، باربكيو، بطاطا ومشروب"
-},
-"price": 14,
-"opts": null,
-"img": "img/m/wings.webp",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
-},
-{
-"id": "wings15",
-"cat": "kilo",
-"name": {
-"en": "Wings, 1.5 kg",
-"ar": "جوانح، كيلو ونص"
-},
-"desc": {
-"en": "Garlic, BBQ sauce, fries and a soft drink",
-"ar": "توم، صوص باربكيو، بطاطا ومشروب"
-},
-"price": 20.9,
-"opts": null,
-"img": "img/m/wings.webp",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
-},
-{
-"id": "wingsspicy",
-"cat": "kilo",
-"name": {
-"en": "Spicy wings, 1 kg",
-"ar": "جوانح حرّة، كيلو"
+"en": "Wings",
+"ar": "جوانح"
 },
 "desc": {
 "en": "",
 "ar": ""
 },
+"price": null,
+"opts": [
+{
+"en": "1 kg",
+"ar": "كيلو",
 "price": 14,
-"opts": null,
+"note": {
+"en": "Secret sauce, garlic, BBQ, fries and a soft drink",
+"ar": "صوص سرّي، توم، باربكيو، بطاطا ومشروب"
+}
+},
+{
+"en": "1.5 kg",
+"ar": "كيلو ونص",
+"price": 20.9,
+"note": {
+"en": "Garlic, BBQ sauce, fries and a soft drink",
+"ar": "توم، صوص باربكيو، بطاطا ومشروب"
+}
+},
+{
+"en": "Spicy, 1 kg",
+"ar": "حرّة، كيلو",
+"price": 14,
+"note": {
+"en": "",
+"ar": ""
+}
+},
+{
+"en": "Buffalo, 1 kg",
+"ar": "بافلو، كيلو",
+"price": 14,
+"note": {
+"en": "",
+"ar": ""
+}
+}
+],
 "img": "img/m/wings.webp",
 "badge": "",
 "best": false,
@@ -124,95 +123,47 @@ window.BOO={
 "soldout": false
 },
 {
-"id": "wingsbuffalo",
+"id": "shrimp",
 "cat": "kilo",
 "name": {
-"en": "Buffalo wings, 1 kg",
-"ar": "جوانح بافلو، كيلو"
+"en": "Shrimp",
+"ar": "قريدس"
 },
 "desc": {
 "en": "",
 "ar": ""
 },
-"price": 14,
-"opts": null,
-"img": "",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
-},
+"price": null,
+"opts": [
 {
-"id": "shrimphalf",
-"cat": "kilo",
-"name": {
-"en": "Shrimp, ½ kg",
-"ar": "قريدس، نص كيلو"
-},
-"desc": {
+"en": "½ kg",
+"ar": "نص كيلو",
+"price": 12,
+"note": {
 "en": "Cocktail sauce and a soft drink",
 "ar": "صوص كوكتيل ومشروب"
-},
-"price": 12,
-"opts": null,
-"img": "img/m/shrimp.webp",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
+}
 },
 {
-"id": "shrimp1",
-"cat": "kilo",
-"name": {
-"en": "Shrimp, 1 kg",
-"ar": "قريدس، كيلو"
-},
-"desc": {
+"en": "1 kg",
+"ar": "كيلو",
+"price": 24,
+"note": {
 "en": "Fries, cocktail sauce and a soft drink",
 "ar": "بطاطا، صوص كوكتيل ومشروب"
-},
-"price": 24,
-"opts": null,
-"img": "img/m/shrimp.webp",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
+}
 },
 {
-"id": "shrimpspicy",
-"cat": "kilo",
-"name": {
-"en": "Spicy shrimp, 1 kg",
-"ar": "قريدس حرّ، كيلو"
-},
-"desc": {
+"en": "Spicy, 1 kg",
+"ar": "حرّ، كيلو",
+"price": 24,
+"note": {
 "en": "",
 "ar": ""
-},
-"price": 24,
-"opts": null,
-"img": "",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
-},
-{
-"id": "makanek",
-"cat": "kilo",
-"name": {
-"en": "Makanek, ½ kg",
-"ar": "مقانق، نص كيلو"
-},
-"desc": {
-"en": "Iceberg and mayo sauce",
-"ar": "خس آيسبرغ وصوص مايونيز"
-},
-"price": 17,
-"opts": null,
-"img": "",
+}
+}
+],
+"img": "img/m/shrimp.webp",
 "badge": "",
 "best": false,
 "hidden": false,
@@ -232,6 +183,25 @@ window.BOO={
 "price": 30,
 "opts": null,
 "img": "img/m/riyash.webp",
+"badge": "",
+"best": false,
+"hidden": false,
+"soldout": false
+},
+{
+"id": "makanek",
+"cat": "kilo",
+"name": {
+"en": "Makanek, ½ kg",
+"ar": "مقانق، نص كيلو"
+},
+"desc": {
+"en": "Iceberg and mayo sauce",
+"ar": "خس آيسبرغ وصوص مايونيز"
+},
+"price": 17,
+"opts": null,
+"img": "",
 "badge": "",
 "best": false,
 "hidden": false,
@@ -352,6 +322,25 @@ window.BOO={
 "soldout": false
 },
 {
+"id": "american",
+"cat": "burgers",
+"name": {
+"en": "American",
+"ar": "أميركان"
+},
+"desc": {
+"en": "Beef, cheddar, onion, lettuce, tomato, mayo",
+"ar": "لحمة، شيدر، بصل، خس، بندورة، مايونيز"
+},
+"price": 7.5,
+"opts": null,
+"img": "img/m/american.webp",
+"badge": "",
+"best": false,
+"hidden": false,
+"soldout": false
+},
+{
 "id": "patty",
 "cat": "burgers",
 "name": {
@@ -365,25 +354,6 @@ window.BOO={
 "price": 8.5,
 "opts": null,
 "img": "img/m/chpatty.webp",
-"badge": "",
-"best": false,
-"hidden": false,
-"soldout": false
-},
-{
-"id": "grilled",
-"cat": "burgers",
-"name": {
-"en": "Grilled Chicken",
-"ar": "دجاج مشوي"
-},
-"desc": {
-"en": "Grilled chicken, lettuce, mayo, cocktail",
-"ar": "دجاج مشوي، خس، مايونيز، كوكتيل"
-},
-"price": 7,
-"opts": null,
-"img": "img/m/grilled.webp",
 "badge": "",
 "best": false,
 "hidden": false,
@@ -409,19 +379,19 @@ window.BOO={
 "soldout": false
 },
 {
-"id": "american",
+"id": "grilled",
 "cat": "burgers",
 "name": {
-"en": "American",
-"ar": "أميركان"
+"en": "Grilled Chicken",
+"ar": "دجاج مشوي"
 },
 "desc": {
-"en": "Beef, cheddar, onion, lettuce, tomato, mayo",
-"ar": "لحمة، شيدر، بصل، خس، بندورة، مايونيز"
+"en": "Grilled chicken, lettuce, mayo, cocktail",
+"ar": "دجاج مشوي، خس، مايونيز، كوكتيل"
 },
-"price": 7.5,
+"price": 7,
 "opts": null,
-"img": "img/m/american.webp",
+"img": "img/m/grilled.webp",
 "badge": "",
 "best": false,
 "hidden": false,
