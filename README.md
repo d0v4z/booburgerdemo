@@ -1,16 +1,10 @@
-# Boo Burger — website demo
+# Boo Burger
 
-Demo site for Boo Burger (Monot · Batroun · Saida), built by Yalla Website.
+Website for Boo Burger (Monot, Batroun, Saida), built by Yalla Website. English and Arabic.
 
-## Pages
-- `/` — home: Tray of Happiness intro, The Boo Experience, scroll menu, branches
-- `/menu/` — full menu with USD + LBP prices
-- `/thestory/` — Ibrahim Farchoukh's walk from Beirut to Saida
+- `/` home, `/menu/` full menu, `/order/` sends the order to the branch on WhatsApp, `/thestory/` Ibrahim's walk
+- `/inhousemenu/` table menu for the QR code (view only, both languages)
+- `/admin/` prices, photos, sold out, offers, closed days and branch numbers
 
-## Publish on GitHub Pages
-Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, folder `/ (root)` → Save.
-The site will be live at `https://d0v4z.github.io/booburgerdemo/`.
-
-## Custom domain later
-When the domain is bought: add a `CNAME` file with the domain, set it in Settings → Pages,
-and change `<base href="/booburgerdemo/">` in `404.html` to `<base href="/">`.
+Edit `tools/build.py` (pages) and `tools/data.py` (starting menu), then run `python3 tools/data.py && python3 tools/build.py`.
+Raise `V` in `tools/build.py` after changing css or js.
