@@ -164,7 +164,7 @@
     t.innerHTML = D.cats.map(function (c) { var L = byCat(c.id); return L.length ? '<section><h2><span>' + esc(c.en) + '</span><span lang="ar" dir="rtl">' + esc(c.ar) + '</span></h2>' + L.map(function (m) { return '<div class="ti' + (m.img ? '' : ' no') + '">' + (m.img ? pic(m) : '') + '<div><b>' + esc(m.name.en) + '</b><span class="a" lang="ar">' + esc(m.name.ar) + '</span>' + (m.desc && m.desc.en ? '<p>' + esc(m.desc.en) + '</p>' : '') + (m.soldout ? '<p>Sold out · خلص</p>' : '') + '</div><span class="pr">' + (opts(m) ? m.opts.map(function (o) { return esc(o.en) + ' ' + usd(o.price); }).join('<br>') : has(m.price) ? usd(m.price) + '<small>' + (m.price * (+D.info.rate || 90000) / 1000 | 0).toLocaleString('en-US') + ',000 LBP</small>' : 'Ask') + '</span></div>'; }).join('') + '</section>' : ''; }).join('');
   }
 
-  var IO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); IO.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  var IO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var t = e.target; (t.parentNode.id === 'arches' ? $$('.ar') : [t]).forEach(function (x) { x.classList.add('in'); IO.unobserve(x); }); } }); }, { rootMargin: '0px 0px -8% 0px' });
   var VO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !RM) e.target.play().catch(function () {}); else e.target.pause(); }); }, { threshold: .15 });
   $$('[data-play]').forEach(function (v) { VO.observe(v); });
   function paint() {
