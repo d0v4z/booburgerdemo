@@ -1,7 +1,7 @@
 """Builds the pages. Run after editing: python3 tools/build.py. Raise V when css or js change."""
 import os,html
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
-V=1; SITE='https://booburgerdemo.vercel.app/'
+V=2; SITE='https://booburgerdemo.vercel.app/'
 e=lambda s:html.escape(s,quote=True)
 def T(tag,en,ar,cls='',x=''): return f'<{tag}{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}{" "+x if x else ""} data-en="{e(en)}" data-ar="{e(ar)}">{html.escape(en)}</{tag}>'
 S=lambda en,ar:T('span',en,ar)

@@ -40,7 +40,7 @@
 
   /* the bell: goes to the order once there is something on it */
   var B = $('#bell'), hero = $('.hero');
-  function bell() { if (!B) return; var s = sum(); B.href = R + (s.n ? 'order/' : 'menu/'); $('span', B).textContent = s.n ? tr(s.n + (s.n > 1 ? ' items, ' : ' item, '), s.n + ' × ') + usd(s.t) : tr('Order now', 'اطلب هلّق'); float(); }
+  function bell() { if (!B) return; var s = sum(); B.href = R + (s.n ? 'order/' : 'menu/'); $('span', B).textContent = s.n ? tr(s.n + (s.n > 1 ? ' items, ' : ' item, '), 'طلبك (' + s.n + ')، ') + usd(s.t) : tr('Order now', 'اطلب هلّق'); float(); }
   function float() { if (!B) return; var n = sum().n, p = document.body.classList; B.classList.toggle('off', p.contains('opage') || (!n && (p.contains('mpage') || !!hero && hero.getBoundingClientRect().bottom > 140))); }
   function ding() { if (!B) return; B.classList.remove('ding'); B.offsetWidth; B.classList.add('ding'); }
   addEventListener('scroll', float, { passive: true });
